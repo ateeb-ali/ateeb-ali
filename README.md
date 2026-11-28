@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"If you are connected to the Internet, you are connected to the threat."*
+*"There is a scale of security that society needs."*
 
-**— Robert Mueller**
+**— Dan Kaminsky**
 
 </td>
 </tr>
