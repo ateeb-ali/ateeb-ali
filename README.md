@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"There is a scale of security that society needs."*
+*"You cannot build just a back door for just the good guys."*
 
-**— Dan Kaminsky**
+**— Alex Stamos**
 
 </td>
 </tr>
