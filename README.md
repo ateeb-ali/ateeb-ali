@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"You cannot build just a back door for just the good guys."*
+*"Data is a precious thing and will last longer than the systems themselves."*
 
-**— Alex Stamos**
+**— Tim Berners-Lee**
 
 </td>
 </tr>
