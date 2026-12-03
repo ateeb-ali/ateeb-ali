@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Data is a precious thing and will last longer than the systems themselves."*
+*"The user's going to pick dancing pigs over security every time."*
 
-**— Tim Berners-Lee**
+**— Bruce Schneier**
 
 </td>
 </tr>
