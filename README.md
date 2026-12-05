@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Security is a trade-off."*
+*"Passwords are like underwear: don't let people see it, change it often, and don't share it with strangers."*
 
-**— Bruce Schneier**
+**— Chris Pirillo**
 
 </td>
 </tr>
