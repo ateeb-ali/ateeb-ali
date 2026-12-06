@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Passwords are like underwear: don't let people see it, change it often, and don't share it with strangers."*
+*"The security of a network should not depend on the secrecy of its structure."*
 
-**— Chris Pirillo**
+**— Marcus J. Ranum**
 
 </td>
 </tr>
