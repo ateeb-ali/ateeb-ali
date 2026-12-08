@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"There is no computer security product that acts as magical security dust."*
+*"The universe allows cryptography."*
 
-**— Bruce Schneier**
+**— Cory Doctorow**
 
 </td>
 </tr>
