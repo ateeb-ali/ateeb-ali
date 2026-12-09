@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"The universe allows cryptography."*
+*"We're entering a world in which everything can be hacked."*
 
-**— Cory Doctorow**
+**— Marc Goodman**
 
 </td>
 </tr>
