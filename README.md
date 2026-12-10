@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"We're entering a world in which everything can be hacked."*
+*"The human element is still the weakest link in cybersecurity."*
 
-**— Marc Goodman**
+**— Stewart Baker**
 
 </td>
 </tr>
