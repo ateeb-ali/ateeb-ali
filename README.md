@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"The human element is still the weakest link in cybersecurity."*
+*"Security is both a feeling and a reality."*
 
-**— Stewart Baker**
+**— Bruce Schneier**
 
 </td>
 </tr>
