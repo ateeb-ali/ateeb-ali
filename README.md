@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Social engineering involves compromising the individuals who use these systems."*
+*"You cannot build just a back door for just the good guys."*
 
-**— Kevin Mitnick**
+**— Alex Stamos**
 
 </td>
 </tr>
