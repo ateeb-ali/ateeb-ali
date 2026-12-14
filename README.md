@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"You cannot build just a back door for just the good guys."*
+*"Security exists to facilitate trust."*
 
-**— Alex Stamos**
+**— Bruce Schneier**
 
 </td>
 </tr>
