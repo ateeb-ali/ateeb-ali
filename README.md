@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Hackers are the immune system of the digital world."*
+*"The reality of security is mathematical."*
 
-**— Keren Elazari**
+**— Bruce Schneier**
 
 </td>
 </tr>
