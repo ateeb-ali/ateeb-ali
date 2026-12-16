@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Security exists to facilitate trust."*
+*"Hackers are the immune system of the digital world."*
 
-**— Bruce Schneier**
+**— Keren Elazari**
 
 </td>
 </tr>
