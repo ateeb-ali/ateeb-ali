@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Hackers are the immune system of the digital world."*
+*"Some of us got to go out and fix it."*
 
-**— Keren Elazari**
+**— Dan Kaminsky**
 
 </td>
 </tr>
