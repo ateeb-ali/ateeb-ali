@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Some of us got to go out and fix it."*
+*"I like to keep it that way."*
 
-**— Dan Kaminsky**
+**— Wietse Venema**
 
 </td>
 </tr>
