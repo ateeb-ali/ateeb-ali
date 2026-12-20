@@ -69,7 +69,7 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"I like to keep it that way."*
+*"People should have a choice in what software they want to use."*
 
 **— Wietse Venema**
 
