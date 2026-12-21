@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"People should have a choice in what software they want to use."*
+*"The best security experts constantly think about how to get around security."*
 
-**— Wietse Venema**
+**— Bruce Schneier**
 
 </td>
 </tr>
