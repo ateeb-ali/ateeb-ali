@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"The best security experts constantly think about how to get around security."*
+*"The future is now. We live in a cyber society."*
 
-**— Bruce Schneier**
+**— Marco Ciappelli**
 
 </td>
 </tr>
