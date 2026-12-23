@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"The future is now. We live in a cyber society."*
+*"Securing an environment of Windows platforms is like trying to nail Jell-O to a tree."*
 
-**— Marco Ciappelli**
+**— Gene Spafford**
 
 </td>
 </tr>
