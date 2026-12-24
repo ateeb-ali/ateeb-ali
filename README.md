@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Securing an environment of Windows platforms is like trying to nail Jell-O to a tree."*
+*"Before you reuse software, make sure it actually works."*
 
-**— Gene Spafford**
+**— Ralph Johnson**
 
 </td>
 </tr>
