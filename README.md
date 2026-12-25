@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Before you reuse software, make sure it actually works."*
+*"Hackers just can't see something broken in the world and leave it be."*
 
-**— Ralph Johnson**
+**— Keren Elazari**
 
 </td>
 </tr>
