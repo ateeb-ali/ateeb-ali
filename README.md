@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"The Internet was never designed to be secure."*
+*"Data is a precious thing and will last longer than the systems themselves."*
 
-**— Dan Kaminsky**
+**— Tim Berners-Lee**
 
 </td>
 </tr>
