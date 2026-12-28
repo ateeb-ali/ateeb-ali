@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Data is a precious thing and will last longer than the systems themselves."*
+*"Security is excessive until it is not enough."*
 
-**— Tim Berners-Lee**
+**— Robbie Sinclair**
 
 </td>
 </tr>
