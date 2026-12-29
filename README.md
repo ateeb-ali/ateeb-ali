@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Security is excessive until it is not enough."*
+*"Why do hackers use social engineering? It's actually easier than doing a technical exploit."*
 
-**— Robbie Sinclair**
+**— Kevin Mitnick**
 
 </td>
 </tr>
