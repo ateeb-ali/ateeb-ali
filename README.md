@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Why do hackers use social engineering? It's actually easier than doing a technical exploit."*
+*"There are two types of companies: those that know they've been hacked, and those that don't know yet."*
 
-**— Kevin Mitnick**
+**— John Chambers**
 
 </td>
 </tr>
