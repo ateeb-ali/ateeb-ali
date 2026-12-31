@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"There are two types of companies: those that know they've been hacked, and those that don't know yet."*
+*"Security is a combination of people, process, and technology."*
 
-**— John Chambers**
+**— Bruce Schneier**
 
 </td>
 </tr>
