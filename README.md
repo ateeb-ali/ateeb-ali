@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Security is a combination of people, process, and technology."*
+*"Some of us got to go out and fix it."*
 
-**— Bruce Schneier**
+**— Dan Kaminsky**
 
 </td>
 </tr>
