@@ -69,9 +69,9 @@ Selected writeups and solutions are maintained on GitHub.
 
 ### 🛡️ Daily Cybersecurity Thought
 
-*"Some of us got to go out and fix it."*
+*"Nothing is 100% safe."*
 
-**— Dan Kaminsky**
+**— Mikko Hyppönen**
 
 </td>
 </tr>
